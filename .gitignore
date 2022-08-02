@@ -1,0 +1,20 @@
+# Local logs and caches
+logs/
+*.log
+
+# OS junk
+.DS_Store
+
+# build output
+build/
+dist/
+
+# npm
+node_modules/
+
+# configs that drift
+.env
+*.local
+
+# instructions
+AGENTS.md

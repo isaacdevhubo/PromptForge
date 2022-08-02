@@ -1,0 +1,13 @@
+{
+  "name": "signalforge",
+  "version": "0.1.0",
+  "description": "A CLI-first idea generator that mixes trading signal models with AI helpers for quick solo projects.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node ./bin/signalforge.js",
+    "preview": "node ./src/demo.js"
+  },
+  "license": "MIT",
+  "author": "isaacdevhubo"
+}
