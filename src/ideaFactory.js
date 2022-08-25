@@ -1,4 +1,10 @@
-import { signalThemes, aiPersonas, stackChoices, habitCadence } from "./seedData.js";
+import {
+  signalThemes,
+  aiPersonas,
+  stackChoices,
+  habitCadence
+} from "./seedData.js";
+import { deploymentModes } from "../configs/deploymentModes.js";
 
 // Quick helper so the generator can stay textual even without heavy libs.
 const pick = (candidates) => candidates[Math.floor(Math.random() * candidates.length)];
@@ -9,6 +15,7 @@ export const expressIdea = (options = {}) => {
 
   const stack = options.stack ?? pick(stackChoices);
   const cadence = options.cadence ?? pick(habitCadence);
+  const deployment = options.deployment ?? pick(deploymentModes);
 
   const signalFocus = `SignalForge pairs the ${theme.label} feel with ${persona.handle} as the storyteller.`;
   const stackPitch = `Build stack: ${stack} so deployments stay lean.`;
@@ -19,6 +26,7 @@ export const expressIdea = (options = {}) => {
     signalFocus,
     stackPitch,
     `Habit: ${cadence}`,
+    `Deployment frame: ${deployment.name} (${deployment.note})`,
     commitTone
   ];
 
@@ -26,6 +34,7 @@ export const expressIdea = (options = {}) => {
     theme,
     persona,
     stack,
+    deployment,
     cadence,
     summary: narrative.join(" \n"),
     ideaId: `sig-${Date.now().toString(36)}`
