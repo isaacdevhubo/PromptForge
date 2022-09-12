@@ -6,7 +6,8 @@
   "main": "src/index.js",
   "scripts": {
     "start": "node ./bin/signalforge.js",
-    "preview": "node ./src/demo.js"
+    "preview": "node ./src/demo.js",
+    "test": "node tests/ideaFactory.test.js"
   },
   "license": "MIT",
   "author": "isaacdevhubo"
