@@ -24,6 +24,12 @@ Every run surfaces a fresh hypothesis, stack choices, and deployment notes so I 
 - [ ] Build a small web interface to keep the CLI output handy
 - [ ] Document the learning diary for each idea so the backlog stays alive
 
+## Idea Journal
+`docs/notes.md` records the runs I do on off-hours. That file keeps the persona picks, stacks, and deployment decisions tied to weekends and late-night experiments instead of letting them disappear in chat threads.
+
+## Tests
+`npm run test` exercises the core idea factory so I can make sure every iteration still prints a `Brief:` line and stack info.\n
+
 ## Architecture Notes
 - `/src` holds the idea factory and helpers that format the narrative.
 - `/bin` will expose a minimal CLI wrapper for quick seeds.
